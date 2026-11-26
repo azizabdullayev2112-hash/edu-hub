@@ -4,6 +4,7 @@ import { Hero } from './components/Hero';
 import { RoadmapView } from './components/RoadmapView';
 import { GlossaryView } from './components/GlossaryView';
 import { QuizView } from './components/QuizView';
+import { AiSimplifierView } from './components/AiSimplifierView';
 import { AcademicTerm, SkillRoadmap } from './types';
 
 import rawTerms from '../data/terms.json';
@@ -13,7 +14,7 @@ const terms = rawTerms as AcademicTerm[];
 const roadmaps = rawRoadmaps as SkillRoadmap[];
 
 export function App() {
-  const [activeTab, setActiveTab] = useState<'roadmaps' | 'glossary' | 'quiz'>('roadmaps');
+  const [activeTab, setActiveTab] = useState<'roadmaps' | 'glossary' | 'quiz' | 'ai'>('roadmaps');
 
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col selection:bg-indigo-500 selection:text-white">
@@ -31,6 +32,7 @@ export function App() {
           {activeTab === 'roadmaps' && <RoadmapView roadmaps={roadmaps} />}
           {activeTab === 'glossary' && <GlossaryView terms={terms} />}
           {activeTab === 'quiz' && <QuizView terms={terms} />}
+          {activeTab === 'ai' && <AiSimplifierView />}
         </div>
       </main>
 

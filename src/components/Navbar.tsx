@@ -1,9 +1,9 @@
 import React from 'react';
-import { BookOpen, Map, BrainCircuit, Github, Sparkles } from 'lucide-react';
+import { BookOpen, Map, BrainCircuit, Github, Sparkles, Cpu } from 'lucide-react';
 
 interface NavbarProps {
-  activeTab: 'roadmaps' | 'glossary' | 'quiz';
-  setActiveTab: (tab: 'roadmaps' | 'glossary' | 'quiz') => void;
+  activeTab: 'roadmaps' | 'glossary' | 'quiz' | 'ai';
+  setActiveTab: (tab: 'roadmaps' | 'glossary' | 'quiz' | 'ai') => void;
 }
 
 export const Navbar: React.FC<NavbarProps> = ({ activeTab, setActiveTab }) => {
@@ -61,11 +61,23 @@ export const Navbar: React.FC<NavbarProps> = ({ activeTab, setActiveTab }) => {
             <BrainCircuit className="w-4 h-4" />
             <span>Quiz & Flashcards</span>
           </button>
+
+          <button
+            onClick={() => setActiveTab('ai')}
+            className={`flex items-center space-x-1.5 px-3 py-1.5 rounded-lg text-sm font-medium transition-all ${
+              activeTab === 'ai'
+                ? 'bg-indigo-600 text-white shadow-sm'
+                : 'text-slate-300 hover:text-white hover:bg-slate-700/40'
+            }`}
+          >
+            <Cpu className="w-4 h-4" />
+            <span>AI Simplifier</span>
+          </button>
         </nav>
 
         <div className="flex items-center space-x-3">
           <a
-            href="https://github.com"
+            href="https://github.com/azizabdullayev2112-hash/edu-hub"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center space-x-2 text-sm text-slate-400 hover:text-white px-3 py-1.5 rounded-lg border border-slate-700 hover:border-slate-600 transition"

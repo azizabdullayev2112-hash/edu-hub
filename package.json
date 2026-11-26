@@ -10,6 +10,7 @@
     "preview": "vite preview",
     "validate": "node scripts/validate-dataset.js",
     "generate:docs": "node scripts/export-markdown.js",
+    "generate:term": "node scripts/generate-term.js",
     "stats": "node scripts/stats.js",
     "test": "npm run validate"
   },

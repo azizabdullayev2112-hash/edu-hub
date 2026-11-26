@@ -96,7 +96,14 @@ Open [http://localhost:5173](http://localhost:5173) in your browser.
 npm test
 ```
 
-### 4. Build for Production
+### 4. Generate New ELI5 Terms via FreeLLMAPI (Optional)
+Point the CLI generator to your local [FreeLLMAPI](https://github.com) OpenAI-compatible gateway (`http://localhost:3001/v1`) to draft new glossary entries automatically:
+```bash
+npm run generate:term -- "Consistent Hashing" --save
+npm test && npm run generate:docs
+```
+
+### 5. Build for Production
 ```bash
 npm run build
 ```

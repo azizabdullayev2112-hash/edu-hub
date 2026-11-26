@@ -88,5 +88,50 @@
         "projectMilestone": "Create an open-source domain-specific academic search engine with vector embeddings."
       }
     ]
+  },
+  {
+    "id": "fullstack-web-engineering",
+    "title": "Full-Stack Web Engineering",
+    "description": "End-to-end modern web development from browser fundamentals and reactive UIs to scalable APIs, databases, and cloud CI/CD.",
+    "targetAudience": "Aspiring web engineers and self-taught builders launching production apps",
+    "estimatedWeeks": 18,
+    "phases": [
+      {
+        "phaseNumber": 1,
+        "name": "Web Standards & Reactive Frontend",
+        "description": "Master HTTP, semantic HTML, modern CSS layouts, TypeScript, and component-driven UI state.",
+        "skills": [
+          "HTTP/HTTPS, DNS & Browser Rendering Lifecycle",
+          "Semantic HTML5 & Accessible UI (ARIA)",
+          "Modern CSS Grid, Flexbox & Utility Design Systems",
+          "TypeScript & Component State Management"
+        ],
+        "projectMilestone": "Build an accessible, responsive educational dashboard with offline local storage."
+      },
+      {
+        "phaseNumber": 2,
+        "name": "Backend APIs, Auth & Persistence",
+        "description": "Design secure REST/GraphQL services, relational schemas, and authentication flows.",
+        "skills": [
+          "RESTful API Design & Input Validation",
+          "Relational Databases (PostgreSQL) & Indexing",
+          "OAuth 2.0, JWT & Password Hashing (Argon2)",
+          "Caching Strategies with Redis"
+        ],
+        "projectMilestone": "Create a rate-limited API service with role-based auth and automated integration tests."
+      },
+      {
+        "phaseNumber": 3,
+        "name": "DevOps, Containers & Observability",
+        "description": "Automate testing, containerize workloads, and deploy reliable production systems.",
+        "skills": [
+          "Docker Containers & Multi-Stage Builds",
+          "CI/CD Pipelines with GitHub Actions",
+          "Structured Logging & Health Checks",
+          "Edge Caching & Static CDN Deployment"
+        ],
+        "projectMilestone": "Set up a zero-downtime CI/CD pipeline with automated linting, testing, and preview deploys."
+      }
+    ]
   }
 ]
